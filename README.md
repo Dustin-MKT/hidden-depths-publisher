@@ -34,7 +34,7 @@ Trong repo này: **Settings → Secrets and variables → Actions → New reposi
 - `FB_PAGE_ID` = id trang ở bước 2.5
 - `FB_PAGE_TOKEN` = access_token trang ở bước 2.5
 
-Tuỳ chọn (tab **Variables**): `MAX_PER_DAY` (mặc định 3), `AI_DISCLOSURE` (mặc định `true`: gắn nhãn nội dung có dùng AI theo tham số `is_ai_generated` của Meta).
+Tuỳ chọn (tab **Variables**): `MAX_REELS_PER_DAY` (mặc định 5), `MAX_POSTS_PER_DAY` (mặc định 3), `AI_DISCLOSURE` (mặc định `true`: gắn nhãn nội dung có dùng AI theo tham số `is_ai_generated` của Meta).
 
 ### 4. Kiểm tra kết nối
 **Actions → check-connection → Run workflow**. Kết quả phải có dòng `READY`. Nếu báo thiếu quyền, làm lại bước 2.3 với đủ quyền.
@@ -49,6 +49,16 @@ Tuỳ chọn (tab **Variables**): `MAX_PER_DAY` (mặc định 3), `AI_DISCLOSUR
   - Tối đa `MAX_PER_DAY` Reel trong 24 giờ (Meta cho tối đa 30).
 - **insights.yml** chạy 06:23 mỗi sáng: lấy số liệu từng Reel (lượt phát, thời gian xem trung bình, người theo dõi mới, tương tác) vào `insights/`.
 - Khi có lỗi, workflow báo **failed** và GitHub gửi email cho bạn.
+
+## Loại bài
+
+| `type` | Release cần có | Đăng qua |
+|---|---|---|
+| `reel` (mặc định) | `HDxxx_<Slug>.mp4`, tuỳ chọn `HDxxx_story.mp4` | `/{page}/video_reels` hẹn giờ + Story sau khi lên sóng |
+| `photo` | `HDxxx_post.jpg` | `/{page}/photos` hẹn giờ |
+| `text` | không cần | `/{page}/feed` hẹn giờ |
+
+Giới hạn mỗi 24 giờ: `MAX_REELS_PER_DAY` (mặc định 5), `MAX_POSTS_PER_DAY` cho từng loại ảnh/chữ (mặc định 3).
 
 ## Định dạng `queue/HDxxx.json`
 

@@ -20,7 +20,8 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           GH_TOKEN: ${{ github.token }}
-          MAX_PER_DAY: ${{ vars.MAX_PER_DAY || '3' }}
+          MAX_REELS_PER_DAY: ${{ vars.MAX_REELS_PER_DAY || '5' }}
+          MAX_POSTS_PER_DAY: ${{ vars.MAX_POSTS_PER_DAY || '3' }}
           AI_DISCLOSURE: ${{ vars.AI_DISCLOSURE || 'true' }}
         run: python publisher.py
       - name: Save state
