@@ -10,5 +10,10 @@
   "caption": "There are lakes at the bottom of the ocean. 🌊\n\nDeep in the Gulf of Mexico, brine three to eight times saltier than seawater is so dense that it sinks and collects on the seafloor, forming underwater lakes with their own shorelines, and even brine waterfalls flowing into them.\n\nThere is little to no oxygen inside. Animals that fall in can die, while mussels crowd the shore, feeding on the methane that seeps up from below.\n\nWould you dive in? 👇\n\nSource: NOAA Ocean Exploration\nArtist's simulation, not to scale\n\n#HiddenDepths #ocean #deepsea #brinepool #oceanmystery #science",
   "first_comment": "🧠 Fun fact: brine lakes in the Gulf of Mexico range from about 1 meter across to around 20 km long.\n\n👇 Which would you rather explore: a lake at the bottom of the sea, or the ocean hidden under the ice of a moon?",
   "story": true,
-  "state": "queued"
+  "state": "scheduled",
+  "scheduled_ts": 1796671800,
+  "video_id": "30244650445126694",
+  "log": [
+    "scheduled reel 30244650445126694 for 2026-12-08 02:30 VN"
+  ]
 }
