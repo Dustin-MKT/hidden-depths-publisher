@@ -1,0 +1,5 @@
+work/
+*.mp4
+*.jpg
+__pycache__/
+.env

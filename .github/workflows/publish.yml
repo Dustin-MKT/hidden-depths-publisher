@@ -1,0 +1,31 @@
+name: publish
+on:
+  schedule:
+    - cron: "7,37 * * * *"      # every 30 minutes
+  workflow_dispatch:
+  push:
+    paths: ["queue/**"]
+concurrency: { group: publisher, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - name: Publish queue
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          MAX_PER_DAY: ${{ vars.MAX_PER_DAY || '3' }}
+          AI_DISCLOSURE: ${{ vars.AI_DISCLOSURE || 'true' }}
+        run: python publisher.py
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "hidden-depths-bot"; git config user.email "bot@users.noreply.github.com"
+          git add queue || true
+          git diff --cached --quiet || (git commit -m "publisher: update queue state [skip ci]" && git push)
