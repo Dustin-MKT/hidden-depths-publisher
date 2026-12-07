@@ -12,6 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install requests
@@ -24,6 +25,9 @@ jobs:
           MAX_POSTS_PER_DAY: ${{ vars.MAX_POSTS_PER_DAY || '3' }}
           AI_DISCLOSURE: ${{ vars.AI_DISCLOSURE || 'true' }}
         run: python publisher.py
+      - name: Prune published media
+        if: always()
+        run: ./prune_media.sh || true
       - name: Save state
         if: always()
         run: |

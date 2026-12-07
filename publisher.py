@@ -65,9 +65,18 @@ def save(path, item):
         json.dump(item, f, ensure_ascii=False, indent=2)
 
 def fetch_assets(tag):
+    """Media lives on the orphan branch `media` under media/<ID>/ (preferred) or in a GitHub Release <ID>."""
     os.makedirs(WORK, exist_ok=True)
     if not DRY:
-        subprocess.run(["gh", "release", "download", tag, "-D", WORK, "--clobber"], check=True)
+        got = False
+        if subprocess.run(["git", "fetch", "-q", "--depth=1", "origin", "media"], capture_output=True).returncode == 0:
+            names = subprocess.run(["git", "ls-tree", "--name-only", "FETCH_HEAD", f"media/{tag}/"],
+                                   capture_output=True, text=True).stdout.split()
+            for n in names:
+                data = subprocess.run(["git", "show", f"FETCH_HEAD:{n}"], capture_output=True, check=True).stdout
+                open(os.path.join(WORK, os.path.basename(n)), "wb").write(data); got = True
+        if not got:
+            subprocess.run(["gh", "release", "download", tag, "-D", WORK, "--clobber"], check=True)
     return glob.glob(f"{WORK}/{tag}_*")
 
 def upload_video(edge, path, finish_params):

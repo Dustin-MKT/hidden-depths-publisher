@@ -41,7 +41,7 @@ Tuỳ chọn (tab **Variables**): `MAX_REELS_PER_DAY` (mặc định 5), `MAX_PO
 
 ## Cách hoạt động
 
-- **Hàng đợi:** mỗi tập là một file `queue/HDxxx.json` và một GitHub Release cùng tên chứa video (`HDxxx_<Slug>.mp4`), teaser Story (`HDxxx_story.mp4`).
+- **Hàng đợi:** mỗi tập là một file `queue/HDxxx.json` (nhánh `main`) và thư mục `media/HDxxx/` trên nhánh mồ côi `media` chứa video (`HDxxx_<Slug>.mp4`), teaser Story (`HDxxx_story.mp4`), ảnh (`HPxxx_post.jpg`). Sau khi bài lên sóng, `prune_media.sh` dựng lại nhánh `media` chỉ giữ file chưa đăng. (GitHub Release vẫn được hỗ trợ dự phòng.)
 - **publish.yml** chạy 30 phút/lần và mỗi khi có file mới trong `queue/`:
   - tập `queued` → tải video lên Meta, **hẹn giờ** đăng đúng `publish_at_vn` (giờ Việt Nam). Giờ quá gần (dưới 15 phút) sẽ được dời lên 20 phút sau.
   - tập `scheduled` đã tới giờ → xác nhận đã lên sóng, ghi link, đăng bình luận đầu (`first_comment`), đăng Story từ teaser.
