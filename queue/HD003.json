@@ -11,10 +11,33 @@
   "caption": "Andromeda is coming. 🌌 A galaxy of about a trillion stars is falling toward us at roughly 250,000 mph.\n\nThree pieces of physics explain what happens next:\n🔵 Blueshift: light from an object moving toward us gets squeezed into shorter, bluer waves. That is how we know Andromeda is approaching.\n🌑 Empty space: if the Sun were a grain of sand, the nearest star would be another grain about 30 km away. That is why almost no stars will collide.\n🌀 Tidal force: each galaxy pulls harder on the near side of the other than on the far side, stretching stars into long tails.\n\nThe twist: in 2025, Hubble and Gaia data fed 100,000 simulations, and only about half end in a collision within 10 billion years.\n\nCrash or near miss? 👇\n\nSource: NASA Hubble (2012); ESA/Hubble & Gaia, Sawala et al., Nature Astronomy (2025)\nArtist's simulation, not to scale, time compressed. AI narration.\n\n#HiddenDepths #space #astronomy #physics #Andromeda #MilkyWay #science",
   "first_comment": "🧠 Fun fact: in the 2025 simulations, only about 2% show a head-on collision within 4–5 billion years.\n\n👇 Your bet: 🔴 they collide, or 🔵 near miss?",
   "story": true,
-  "state": "scheduled",
+  "state": "published",
   "scheduled_ts": 1796733000,
   "video_id": "29414888041538128",
   "log": [
     "scheduled reel 29414888041538128 for 2026-12-08 19:30 VN"
-  ]
+  ],
+  "last_status": {
+    "video_status": "ready",
+    "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 75863407
+    },
+    "processing_phase": {
+      "status": "complete"
+    },
+    "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-08T12:30:00+0000"
+    },
+    "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+    }
+  },
+  "published_at": "2026-12-08 19:48",
+  "url": "https://www.facebook.com/reel/29414888041538128/",
+  "comment_id": "29414888041538128_1184672407415518",
+  "story_id": "2404002020436159"
 }
