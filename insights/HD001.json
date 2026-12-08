@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07 18:31",
+  "fetched_at": "2026-12-08 07:05",
   "id": "HD001",
   "type": "reel",
   "topic": "Fermi Bubbles",
@@ -7,23 +7,23 @@
   "pillar": "UNSOLVED",
   "published_at": "2026-12-07 16:53",
   "url": "https://www.facebook.com/reel/2079721209354150/",
-  "plays": 58,
+  "plays": 238,
   "reach": null,
-  "avg_watch_s": 7.5,
-  "reactions": 1,
+  "avg_watch_s": 9.6,
+  "reactions": 2,
   "comments": null,
   "shares": null,
-  "new_follows": 0,
+  "new_follows": 1,
   "raw": {
-    "blue_reels_play_count": 58,
-    "fb_reels_total_plays": 67,
-    "fb_reels_replay_count": 9,
+    "blue_reels_play_count": 238,
+    "fb_reels_total_plays": 293,
+    "fb_reels_replay_count": 55,
     "post_impressions_unique": null,
-    "post_video_avg_time_watched": 7544,
-    "post_video_view_time": 399843,
-    "post_video_followers": 0,
+    "post_video_avg_time_watched": 9635,
+    "post_video_view_time": 2283673,
+    "post_video_followers": 1,
     "post_video_likes_by_reaction_type": {
-      "REACTION_LIKE": 1
+      "REACTION_LIKE": 2
     },
     "post_video_social_actions": {}
   }
