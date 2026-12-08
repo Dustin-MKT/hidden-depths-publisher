@@ -1,22 +1,27 @@
 name: publish
+# GitHub's own schedule is best-effort and skipped ~12 h on 2026-12-07/08,
+# so this job keeps itself alive: it checks the queue every 20 minutes for
+# ~5.5 hours, then dispatches the next run of itself. The cron below only
+# restarts the chain if it ever breaks; a push to queue/ restarts it at once.
 on:
   schedule:
-    - cron: "7,37 * * * *"      # every 30 minutes
+    - cron: "7,37 * * * *"
   workflow_dispatch:
   push:
     paths: ["queue/**"]
-concurrency: { group: publisher, cancel-in-progress: false }
-permissions: { contents: write }
+concurrency: { group: publisher, cancel-in-progress: true }
+permissions: { contents: write, actions: write }
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 1 }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install requests
-      - name: Publish queue
+      - name: Publish loop
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
@@ -24,13 +29,9 @@ jobs:
           MAX_REELS_PER_DAY: ${{ vars.MAX_REELS_PER_DAY || '5' }}
           MAX_POSTS_PER_DAY: ${{ vars.MAX_POSTS_PER_DAY || '3' }}
           AI_DISCLOSURE: ${{ vars.AI_DISCLOSURE || 'true' }}
-        run: python publisher.py
-      - name: Prune published media
-        if: always()
-        run: ./prune_media.sh || true
-      - name: Save state
-        if: always()
-        run: |
-          git config user.name "hidden-depths-bot"; git config user.email "bot@users.noreply.github.com"
-          git add queue || true
-          git diff --cached --quiet || (git commit -m "publisher: update queue state [skip ci]" && (git push || (git pull --rebase && git push)))
+          LOOP_SECONDS: ${{ vars.LOOP_SECONDS || '19800' }}
+        run: ./publish_loop.sh
+      - name: Continue the chain
+        if: success()
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh api -X POST repos/${{ github.repository }}/actions/workflows/publish.yml/dispatches -f ref=main

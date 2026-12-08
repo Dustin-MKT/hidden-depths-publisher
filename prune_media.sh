@@ -3,6 +3,7 @@
 # (state != published, or reel story not yet posted). Keeps the repository small.
 set -euo pipefail
 git fetch -q --depth=1 origin media || { echo "no media branch"; exit 0; }
+base=$(git rev-parse FETCH_HEAD)
 keep=$(python3 - <<'PY'
 import glob, json
 for p in glob.glob("queue/*.json"):
@@ -20,4 +21,5 @@ git read-tree --empty
 for id in $keep; do git ls-tree -r FETCH_HEAD "media/$id" | git update-index --index-info; done
 tree=$(git write-tree)
 commit=$(echo "media: prune published items" | git commit-tree "$tree")
-git push -f origin "$commit:refs/heads/media"
+# only replace the branch if nobody added media since we fetched it
+git push --force-with-lease="refs/heads/media:$base" origin "$commit:refs/heads/media" || echo "media changed meanwhile; prune next pass"
