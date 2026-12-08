@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08 07:05",
+  "fetched_at": "2026-12-08 17:08",
   "id": "HD002",
   "type": "reel",
   "topic": "Brine pools: lakes at the bottom of the ocean",
@@ -7,22 +7,26 @@
   "pillar": "REAL MYSTERY",
   "published_at": "2026-12-08 06:59",
   "url": "https://www.facebook.com/reel/30244650445126694/",
-  "plays": 0,
+  "plays": 12,
   "reach": null,
-  "avg_watch_s": 0.0,
-  "reactions": 0,
-  "comments": null,
+  "avg_watch_s": 21.5,
+  "reactions": 1,
+  "comments": 1,
   "shares": null,
   "new_follows": 0,
   "raw": {
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
-    "fb_reels_replay_count": 0,
+    "blue_reels_play_count": 12,
+    "fb_reels_total_plays": 16,
+    "fb_reels_replay_count": 4,
     "post_impressions_unique": null,
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
+    "post_video_avg_time_watched": 21487,
+    "post_video_view_time": 257847,
     "post_video_followers": 0,
-    "post_video_likes_by_reaction_type": {},
-    "post_video_social_actions": {}
+    "post_video_likes_by_reaction_type": {
+      "REACTION_LIKE": 1
+    },
+    "post_video_social_actions": {
+      "COMMENT": 1
+    }
   }
 }
