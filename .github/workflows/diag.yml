@@ -1,0 +1,12 @@
+name: diag
+on:
+  workflow_dispatch:
+    inputs: { id: { description: "video or post id", required: true } }
+permissions: { contents: read }
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests && python diag.py "${{ inputs.id }}"
+        env: { FB_PAGE_TOKEN: "${{ secrets.FB_PAGE_TOKEN }}", FB_PAGE_ID: "${{ secrets.FB_PAGE_ID }}" }
