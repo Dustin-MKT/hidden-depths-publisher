@@ -11,10 +11,33 @@
   "caption": "How far can we see into space? 🔭\n\nThe universe is 13.8 billion years old, yet we see light from places now 46 billion light-years away.\n\n🐜 Space stretches while light travels, like an ant walking on a rubber band that keeps being pulled. When the light arrives, its starting point is much farther away.\n🌈 The stretch is written into the light: the oldest light (the cosmic microwave background) has been stretched about 1,100 times, all the way into microwaves.\n🫧 So the observable universe is a bubble about 93 billion light-years across, centred on you.\n🚀 Twist: galaxies beyond ~14 billion light-years recede faster than light, and we still see their ancient light.\n\nWatch it again and keep an eye on the stretch counter in the corner.\n\nSource: ESA Planck (age 13.8 billion years) · NASA LAMBDA (CMB, z ≈ 1100) · Encyclopaedia Britannica (observable universe, 93 billion ly) · Davis & Lineweaver 2004, PASA (faster-than-light recession)\nArtist's simulation, not to scale. AI narration.\n\nFollow Hidden Depths for a new mystery every day.\n\n#HiddenDepths #ObservableUniverse #ExpandingUniverse #Cosmology",
   "first_comment": "Galaxies beyond ~14 billion light-years recede faster than light, yet we still see them 🤯 What's beyond our bubble? 🅰️ more of the same 🅱️ something stranger",
   "story": true,
-  "state": "scheduled",
+  "state": "published",
   "scheduled_ts": 1796819400,
   "video_id": "1752252526549041",
   "log": [
     "scheduled reel 1752252526549041 for 2026-12-09 19:30 VN"
-  ]
+  ],
+  "last_status": {
+    "video_status": "ready",
+    "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 59733819
+    },
+    "processing_phase": {
+      "status": "complete"
+    },
+    "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-09T12:30:02+0000"
+    },
+    "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+    }
+  },
+  "published_at": "2026-12-09 19:51",
+  "url": "https://www.facebook.com/reel/1752252526549041/",
+  "comment_id": "1752252526549041_1143099841933119",
+  "story_id": "2697836384052363"
 }
