@@ -11,10 +11,33 @@
   "caption": "The deep sea is not dark. 🌊✨\n\nBelow 1,000 m no sunlight survives, yet more than 3 in 4 open-ocean animals make their own light. Here's how:\n🧪 Luciferin + oxygen, driven by the enzyme luciferase, releases energy as light with almost no heat (\"cold light\").\n🔵 Seawater absorbs red light near the surface and blue travels farthest, so deep-sea eyes are tuned to blue, and most living light is blue.\n🔴 The twist: dragonfish shine a red searchlight (~705 nm) that most deep-sea fish can't see.\n\nLife has invented light at least 94 separate times. What else is glowing down there in colors we can't see?\n\nSource: NOAA Ocean Exploration · MBARI (Martini & Haddock 2017, Sci. Rep.) · UCSB Bioluminescence Web · Smithsonian (2024)\nArtist's simulation, not to scale. AI narration.\nFollow Hidden Depths for a new mystery every day.\n\n#HiddenDepths #DeepSea #Bioluminescence #Ocean #MarineBiology #ScienceExplained #OceanMysteries",
   "first_comment": "🧠 Fun fact: the dragonfish sees its own red light using a pigment derived from chlorophyll, the same molecule plants use to catch sunlight.\n\n👇 Which would you rather have: 🔵 blue light to talk to the whole ocean, or 🔴 a secret red flashlight only you can see?",
   "story": true,
-  "state": "scheduled",
+  "state": "published",
   "scheduled_ts": 1796844600,
   "video_id": "1162040336573025",
   "log": [
     "scheduled reel 1162040336573025 for 2026-12-10 02:30 VN"
-  ]
+  ],
+  "last_status": {
+    "video_status": "ready",
+    "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 31314989
+    },
+    "processing_phase": {
+      "status": "complete"
+    },
+    "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-09T19:30:00+0000"
+    },
+    "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+    }
+  },
+  "published_at": "2026-12-10 02:53",
+  "url": "https://www.facebook.com/reel/1162040336573025/",
+  "comment_id": "1162040336573025_1587651693121014",
+  "story_id": "1668415651688505"
 }
