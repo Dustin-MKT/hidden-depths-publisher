@@ -12,6 +12,7 @@
   "object_id": "122102201835572951",
   "post_id": "122102201835572951",
   "log": [
-    "scheduled photo 122102201835572951 for 2026-12-09 21:00 VN"
+    "scheduled photo 122102201835572951 for 2026-12-09 21:00 VN",
+    "ERROR GET https://graph.facebook.com/v27.0/122102201835572951 -> 400 {\"error\": {\"message\": \"(#100) Tried accessing nonexisting field (is_published)\", \"type\": \"OAuthException\", \"code\": 100, \"fbtrace_id\": \"A7N2X44V1iYGPB0sDqUe0zo\"}}"
   ]
 }
