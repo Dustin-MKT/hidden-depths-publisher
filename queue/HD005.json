@@ -11,5 +11,10 @@
   "caption": "This planet no longer exists. But part of it may still be inside Earth. 🌍\n\n☄️ About 4.5 billion years ago, a Mars-sized world, Theia, is thought to have struck the young Earth\n🌕 The debris became our Moon, and Apollo Moon rocks carry Earth's oxygen-isotope \"fingerprint\"\n🔍 Scientists think Theia's remains may be the two continent-sized blobs deep in Earth's mantle, where earthquake waves slow down (a hypothesis, not proven)\n\nSource: NASA Science (Moon formation) · Caltech / Yuan et al., Nature 2023\nArtist's simulation, not to scale. AI narration.\nFollow Hidden Depths for a new mystery every day.\n\n#HiddenDepths #Moon #Theia #Earth #Space #PlanetaryScience #Science",
   "first_comment": "🧠 Fun fact: the Apollo missions brought back 382 kg (842 lb) of Moon rock, and that is where Earth's chemical fingerprint showed up on the Moon.\n\n👇 Your call: A) Theia is still buried inside Earth, or B) it's gone for good?",
   "story": true,
-  "state": "queued"
+  "state": "scheduled",
+  "scheduled_ts": 1796864400,
+  "video_id": "1865808187900745",
+  "log": [
+    "scheduled reel 1865808187900745 for 2026-12-10 08:00 VN"
+  ]
 }
