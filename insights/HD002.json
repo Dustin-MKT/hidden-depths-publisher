@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10 07:55",
+  "fetched_at": "2026-12-10 17:05",
   "id": "HD002",
   "type": "reel",
   "topic": "Brine pools: lakes at the bottom of the ocean",
@@ -10,7 +10,7 @@
   "plays": 15,
   "reach": null,
   "avg_watch_s": 18.3,
-  "reactions": 1,
+  "reactions": 2,
   "comments": 1,
   "shares": null,
   "new_follows": 0,
@@ -23,7 +23,7 @@
     "post_video_view_time": 274574,
     "post_video_followers": 0,
     "post_video_likes_by_reaction_type": {
-      "REACTION_LIKE": 1
+      "REACTION_LIKE": 2
     },
     "post_video_social_actions": {
       "COMMENT": 1

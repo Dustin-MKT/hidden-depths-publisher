@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10 07:55",
+  "fetched_at": "2026-12-10 17:05",
   "id": "HD003",
   "type": "reel",
   "topic": "Milky Way–Andromeda collision explained: blueshift, empty space, tidal force, 2025 coin flip",
@@ -7,20 +7,20 @@
   "pillar": "UNSOLVED",
   "published_at": "2026-12-08 19:48",
   "url": "https://www.facebook.com/reel/29414888041538128/",
-  "plays": 297,
+  "plays": 300,
   "reach": null,
-  "avg_watch_s": 13.0,
+  "avg_watch_s": 12.9,
   "reactions": 6,
   "comments": 2,
   "shares": null,
   "new_follows": 0,
   "raw": {
-    "blue_reels_play_count": 297,
-    "fb_reels_total_plays": 327,
+    "blue_reels_play_count": 300,
+    "fb_reels_total_plays": 330,
     "fb_reels_replay_count": 30,
     "post_impressions_unique": null,
-    "post_video_avg_time_watched": 13006,
-    "post_video_view_time": 3862903,
+    "post_video_avg_time_watched": 12887,
+    "post_video_view_time": 3866369,
     "post_video_followers": 0,
     "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 6

@@ -1,0 +1,32 @@
+{
+  "fetched_at": "2026-12-10 17:05",
+  "id": "HD005",
+  "type": "reel",
+  "topic": "Theia: the Moon-forming impact and its possible remains inside Earth (LLVPs)",
+  "domain": "planet",
+  "pillar": "UNSOLVED",
+  "published_at": "2026-12-10 08:23",
+  "url": "https://www.facebook.com/reel/1865808187900745/",
+  "plays": 202,
+  "reach": null,
+  "avg_watch_s": 9.3,
+  "reactions": 2,
+  "comments": 1,
+  "shares": null,
+  "new_follows": 0,
+  "raw": {
+    "blue_reels_play_count": 202,
+    "fb_reels_total_plays": 220,
+    "fb_reels_replay_count": 18,
+    "post_impressions_unique": null,
+    "post_video_avg_time_watched": 9299,
+    "post_video_view_time": 1878584,
+    "post_video_followers": 0,
+    "post_video_likes_by_reaction_type": {
+      "REACTION_LIKE": 2
+    },
+    "post_video_social_actions": {
+      "COMMENT": 1
+    }
+  }
+}
