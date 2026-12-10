@@ -11,10 +11,33 @@
   "caption": "Why don't deep-sea fish get crushed?\nHow do fish survive deep-sea pressure? At 8,336 m, a snailfish lives under 800+ times surface pressure, and its body keeps its shape:\n💧 No air inside. Water barely compresses, so pressure pushes equally in and out.\n🧬 The real threat is to proteins. Deep fish pack their cells with TMAO, a molecule that keeps proteins folded.\n🧱 Around 8,200–8,400 m, scientists think fish hit a \"chemical wall\": any more TMAO and their bodies would be more concentrated than seawater.\nWatch to the end: the camera sinks 2.6 km past the wall, where no fish has ever been seen.\nSource: Yancey et al. 2014, PNAS · University of Western Australia & Natural History Museum (2023) · NOAA Ocean Exploration\nArtist's simulation, not to scale. AI narration.\nFollow Hidden Depths for a new mystery every day.\n#HiddenDepths #DeepSea #Snailfish #MarineBiology",
   "first_comment": "Fun fact: the deepest fish ever filmed (8,336 m, a snailfish) was recorded in 2022 in the Izu-Ogasawara Trench, south of Japan, not in the Mariana Trench. Will we ever find a fish below 8,400 m? 🐟 Yes, somewhere · 🧱 No, the wall is real",
   "story": true,
-  "state": "scheduled",
+  "state": "published",
   "scheduled_ts": 1796905800,
   "video_id": "1613086124188713",
   "log": [
     "scheduled reel 1613086124188713 for 2026-12-10 19:30 VN"
-  ]
+  ],
+  "last_status": {
+    "video_status": "ready",
+    "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 21595709
+    },
+    "processing_phase": {
+      "status": "complete"
+    },
+    "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-10T12:30:01+0000"
+    },
+    "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+    }
+  },
+  "published_at": "2026-12-10 19:46",
+  "url": "https://www.facebook.com/reel/1613086124188713/",
+  "comment_id": "1613086124188713_2266586057404223",
+  "story_id": "1789688846492332"
 }
