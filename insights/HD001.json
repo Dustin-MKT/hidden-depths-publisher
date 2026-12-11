@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11 07:08",
+  "fetched_at": "2026-12-11 10:27",
   "id": "HD001",
   "type": "reel",
   "topic": "Fermi Bubbles",
@@ -13,7 +13,7 @@
   "reactions": 3,
   "comments": null,
   "shares": null,
-  "new_follows": null,
+  "new_follows": 1,
   "raw": {
     "blue_reels_play_count": 253,
     "fb_reels_total_plays": 313,
@@ -21,7 +21,7 @@
     "post_impressions_unique": null,
     "post_video_avg_time_watched": 9357,
     "post_video_view_time": 2367514,
-    "post_video_followers": null,
+    "post_video_followers": 1,
     "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 3
     },
