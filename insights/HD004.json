@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15 07:18",
+  "fetched_at": "2026-12-15 14:40",
   "id": "HD004",
   "type": "reel",
   "topic": "Deep-sea bioluminescence: how animals make cold light, why it's blue, and the dragonfish's red searchlight",
@@ -7,20 +7,20 @@
   "pillar": "REAL MYSTERY",
   "published_at": "2026-12-10 02:53",
   "url": "https://www.facebook.com/reel/1162040336573025/",
-  "plays": 198,
+  "plays": 199,
   "reach": null,
-  "avg_watch_s": 7.7,
+  "avg_watch_s": 7.8,
   "reactions": 4,
   "comments": 1,
   "shares": null,
   "new_follows": 0,
   "raw": {
-    "blue_reels_play_count": 198,
-    "fb_reels_total_plays": 214,
+    "blue_reels_play_count": 199,
+    "fb_reels_total_plays": 215,
     "fb_reels_replay_count": 16,
     "post_impressions_unique": null,
-    "post_video_avg_time_watched": 7672,
-    "post_video_view_time": 1519104,
+    "post_video_avg_time_watched": 7796,
+    "post_video_view_time": 1551471,
     "post_video_followers": 0,
     "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 4
