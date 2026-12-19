@@ -784,6 +784,7 @@
     "ERROR GET https://graph.facebook.com/v27.0/122102201835572951 -> 400 {\"error\": {\"message\": \"(#100) Tried accessing nonexisting field (is_published)\", \"type\": \"OAuthException\", \"code\": 100, \"fbtrace_id\": \"AkRSo9M_D5rh4Cd3VWaL95E\"}}",
     "ERROR GET https://graph.facebook.com/v27.0/122102201835572951 -> 400 {\"error\": {\"message\": \"(#100) Tried accessing nonexisting field (is_published)\", \"type\": \"OAuthException\", \"code\": 100, \"fbtrace_id\": \"AtJV4cU-skw9VhdASe6_N03\"}}",
     "ERROR GET https://graph.facebook.com/v27.0/122102201835572951 -> 400 {\"error\": {\"message\": \"(#100) Tried accessing nonexisting field (is_published)\", \"type\": \"OAuthException\", \"code\": 100, \"fbtrace_id\": \"ArXxuQTrlIVXWS64yN4B8U1\"}}",
-    "ERROR GET https://graph.facebook.com/v27.0/122102201835572951 -> 400 {\"error\": {\"message\": \"(#100) Tried accessing nonexisting field (is_published)\", \"type\": \"OAuthException\", \"code\": 100, \"fbtrace_id\": \"AjSZVvqAv2jX0DI_nQilk9V\"}}"
+    "ERROR GET https://graph.facebook.com/v27.0/122102201835572951 -> 400 {\"error\": {\"message\": \"(#100) Tried accessing nonexisting field (is_published)\", \"type\": \"OAuthException\", \"code\": 100, \"fbtrace_id\": \"AjSZVvqAv2jX0DI_nQilk9V\"}}",
+    "ERROR GET https://graph.facebook.com/v27.0/122102201835572951 -> 400 {\"error\": {\"message\": \"(#100) Tried accessing nonexisting field (is_published)\", \"type\": \"OAuthException\", \"code\": 100, \"fbtrace_id\": \"AbAhF5rQOw7ZgZOEf_Ddemo\"}}"
   ]
 }
