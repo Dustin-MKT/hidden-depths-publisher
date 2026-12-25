@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25 13:19",
+  "fetched_at": "2026-12-25 17:14",
   "id": "HD006",
   "type": "reel",
   "topic": "How far can we see into space? Observable universe 46 billion ly radius despite 13.8-billion-year age: expansion of space (ant on a rubber band) + cosmological redshift (CMB stretched ~1,100x) + Hubble sphere twist",
@@ -7,27 +7,22 @@
   "pillar": "REAL MYSTERY",
   "published_at": "2026-12-09 19:51",
   "url": "https://www.facebook.com/reel/1752252526549041/",
-  "plays": 315,
+  "plays": null,
   "reach": null,
-  "avg_watch_s": 27.8,
-  "reactions": 6,
-  "comments": 1,
-  "shares": 1,
-  "new_follows": 0,
+  "avg_watch_s": null,
+  "reactions": null,
+  "comments": null,
+  "shares": null,
+  "new_follows": null,
   "raw": {
-    "blue_reels_play_count": 315,
-    "fb_reels_total_plays": 340,
-    "fb_reels_replay_count": 25,
+    "blue_reels_play_count": null,
+    "fb_reels_total_plays": null,
+    "fb_reels_replay_count": null,
     "post_impressions_unique": null,
-    "post_video_avg_time_watched": 27755,
-    "post_video_view_time": 8742844,
-    "post_video_followers": 0,
-    "post_video_likes_by_reaction_type": {
-      "REACTION_LIKE": 6
-    },
-    "post_video_social_actions": {
-      "COMMENT": 1,
-      "SHARE": 1
-    }
+    "post_video_avg_time_watched": null,
+    "post_video_view_time": null,
+    "post_video_followers": null,
+    "post_video_likes_by_reaction_type": null,
+    "post_video_social_actions": null
   }
 }

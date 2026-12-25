@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25 13:19",
+  "fetched_at": "2026-12-25 17:14",
   "id": "HD007",
   "type": "reel",
   "topic": "Why don't deep-sea fish get crushed? No air to compress (water barely compresses) + pressure deforms proteins, TMAO piezolyte keeps them folded + chemical wall ~8,200–8,400 m (osmotic limit, hypothesis) + deepest fish filmed 8,336 m",
@@ -7,26 +7,22 @@
   "pillar": "UNSOLVED",
   "published_at": "2026-12-10 19:46",
   "url": "https://www.facebook.com/reel/1613086124188713/",
-  "plays": 207,
+  "plays": null,
   "reach": null,
-  "avg_watch_s": 6.5,
-  "reactions": 5,
-  "comments": 1,
+  "avg_watch_s": null,
+  "reactions": null,
+  "comments": null,
   "shares": null,
-  "new_follows": 1,
+  "new_follows": null,
   "raw": {
-    "blue_reels_play_count": 207,
-    "fb_reels_total_plays": 222,
-    "fb_reels_replay_count": 15,
+    "blue_reels_play_count": null,
+    "fb_reels_total_plays": null,
+    "fb_reels_replay_count": null,
     "post_impressions_unique": null,
-    "post_video_avg_time_watched": 6535,
-    "post_video_view_time": 1352908,
-    "post_video_followers": 1,
-    "post_video_likes_by_reaction_type": {
-      "REACTION_LIKE": 5
-    },
-    "post_video_social_actions": {
-      "COMMENT": 1
-    }
+    "post_video_avg_time_watched": null,
+    "post_video_view_time": null,
+    "post_video_followers": null,
+    "post_video_likes_by_reaction_type": null,
+    "post_video_social_actions": null
   }
 }
